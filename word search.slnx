@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="word search/word search.vcxproj" Id="d800d5e3-66da-4e0e-9732-43de2713bd6f" />
+</Solution>
